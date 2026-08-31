@@ -1,0 +1,18 @@
+schema_version = "1.0.0"
+
+id = "rig_doctor"
+version = "1.0.0"
+name = "Rig Doctor"
+tagline = "Find what will break your rig in Unity or Unreal, before you export"
+maintainer = "Bora Üstünışık <ustunisik.bora@gmail.com>"
+type = "add-on"
+
+website = "https://boraustunisik.github.io"
+
+tags = ["Rigging", "Pipeline", "Mesh"]
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
